@@ -3,7 +3,7 @@
  "f": {
   "hp": {
    "v": 0,
-   "t": 1796670042897
+   "t": 1796670322232
   },
   "hpmax": {
    "v": 21,
@@ -20,6 +20,10 @@
   "ddb": {
    "v": "https://homebrewery.naturalcrit.com/share/BvhQUFrNGfSO",
    "t": 1792935074834
+  },
+  "thp": {
+   "v": 0,
+   "t": 1796670323486
   }
  },
  "items": [
@@ -90,5 +94,5 @@
    "up": true
   }
  ],
- "updated": 1796670042897
+ "updated": 1796670323486
 }
