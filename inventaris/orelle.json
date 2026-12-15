@@ -61,11 +61,12 @@
   {
    "id": "mvdoa996wl8r4",
    "c": 1792318712154,
-   "t": 1794548179420,
+   "t": 1797363901502,
    "naam": "Potion of Healing",
    "aantal": 1,
    "notitie": "Van: Versi, the Oracle",
-   "buit": "b:potion-of-healing~versi-the-oracle"
+   "buit": "b:potion-of-healing~versi-the-oracle",
+   "del": true
   },
   {
    "id": "mvdoa9umnefql",
@@ -97,5 +98,5 @@
    "up": true
   }
  ],
- "updated": 1794573549652
+ "updated": 1797363901502
 }
